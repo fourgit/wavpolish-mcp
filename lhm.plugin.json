@@ -1,0 +1,19 @@
+{
+  "author": "WavPolish",
+  "authorUrl": "https://wavpolish.com?ref=lobehub-mcp&utm_medium=directory&utm_campaign=mcp",
+  "category": "media",
+  "description": "Zero-dependency local ITU-R BS.1770-4 LUFS & True Peak loudness meter, Spotify/YouTube/Podcast Loudness Penalty calculator, and 2D FFT 16 kHz fake-lossless WAV & AI vocal harshness detector.",
+  "homepage": "https://wavpolish.com/loudness-penalty?ref=lobehub-mcp&utm_medium=directory&utm_campaign=mcp",
+  "icon": "🎚️",
+  "identifier": "fourgit-wavpolish-mcp",
+  "localizations": [
+    {
+      "description": "零依赖本地离线 ITU-R BS.1770-4 LUFS 响度与真峰值检测、Spotify/播客响度惩罚计算，以及 16kHz 假无损 WAV 与 AI 金属齿音频谱质检 MCP 工具。",
+      "locale": "zh-CN",
+      "name": "WavPolish 音频响度与真假无损频谱质检 MCP"
+    }
+  ],
+  "name": "WavPolish — Audio LUFS & Lossless Spectrogram Forensics",
+  "tags": ["audio", "mastering", "lufs", "podcast", "spectrogram", "music"],
+  "version": "1.0.0"
+}

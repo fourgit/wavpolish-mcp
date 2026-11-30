@@ -1,0 +1,46 @@
+{
+  "name": "wavpolish-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency local audio forensics CLI & MCP server — ITU-R BS.1770-4 LUFS / True Peak loudness meter, Spotify/YouTube/Podcast Loudness Penalty calculator, and 2D FFT 16 kHz fake-lossless WAV & AI harshness detector.",
+  "type": "module",
+  "license": "MIT",
+  "mcpName": "io.github.fourgit/wavpolish-mcp",
+  "homepage": "https://wavpolish.com/loudness-penalty?ref=github-mcp&utm_medium=readme&utm_campaign=mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fourgit/wavpolish-mcp.git"
+  },
+  "bin": {
+    "wavpolish-mcp": "bin/wavpolish-mcp.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "files": [
+    "bin/",
+    "server.json",
+    "glama.json",
+    "lhm.plugin.json",
+    "Dockerfile",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "audio-mastering",
+    "lufs",
+    "loudness-penalty",
+    "true-peak",
+    "spectrogram",
+    "fake-lossless",
+    "webaudio",
+    "podcast-audio",
+    "ai-music",
+    "claude",
+    "cursor"
+  ]
+}
